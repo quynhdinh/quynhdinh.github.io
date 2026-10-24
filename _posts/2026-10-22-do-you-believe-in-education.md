@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "I believe in education"
+title: "Believing in education"
 ---
 
-Earlier this month, I went back to campus to take the final exam for a course I had been taking online: Machine Learning. Since I was working full-time while taking the course, I had fallen a little behind. But I spent the last two weeks studying seriously and managed to do quite well on the exam.
+Earlier this month, I went back to campus to take the final exam for a course I had been taking online: Machine Learning. Since I was working full-time while taking the course, juggling with 2 other courses, taking on one other high IQ course, I had fallen a little behind. But I spent the last two weeks studying seriously and managed to do quite well on the exam.
 
 Three of us rented a car and drove to and from the airport together. During the drive, I noticed something that genuinely surprised me. The other two didn't bother to discuss the solution to the exam or didn't seem particularly interested in the course material or excited about what they had learned. They seemed to see the course as just another requirement to get through. I found that hard to relate to because I felt the complete opposite.
 
-I was genuinely excited about the intellectual muscles I had developed from studying the textbook. I was amazed by how much we had covered in just 2.5 half months—nearly 500 pages of material. I loved finally understanding unfamiliar concepts, making sense of all the terminology, and being able to read all of these strange mathematics formulas. More than anything, I was thrilled to finally understand the fundamentals of AI in an era when artificial intelligence is transforming the world around us. It felt empowering to move beyond hearing about AI everywhere and actually begin to understand how it works.
+I was genuinely excited about the brain muscles I had developed from studying the textbook. I was amazed by how much we had covered in just 2.5 half months—nearly 500 pages of material. I loved finally understanding unfamiliar concepts, making sense of all the terminology, and being able to read all of these strange math formulas. More than anything, I was thrilled to finally understand the fundamentals of AI in an era when AI is transforming the world around us. It felt empowering to move beyond hearing about AI everywhere and actually begin to understand how it works.
 
 What surprised me most was realizing that not everyone felt the same way. While I was fascinated by how much I had learned, others seemed content with doing just enough to pass.
 
