@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Two important ideas with bitsets"
+title: "[Tech] Two important ideas with bitsets"
 ---
 
 With beginners, most people struggle when they first encounter bitsets. Here are two important ideas to keep in mind:

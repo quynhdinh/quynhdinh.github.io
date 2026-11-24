@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Dijkstra in depth(WIP)"
+title: "[Tech] Dijkstra in depth(WIP)"
 ---
 
 For the long time I think the Dijkstra algorithm only has a usage in finding the shortest path in a graph.

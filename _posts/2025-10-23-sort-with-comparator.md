@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Sort Indices, Not Values - a Comparator Trick for Preserving Original Indices"
+title: "[Tech] Sort Indices, Not Values - a Comparator Trick for Preserving Original Indices"
 ---
 
 Hi! This will be a quick one. We are now solving two sum problem, where you are given an array of integers and a target integer. You need to find two indices in the array such that their sum is equal to the target integer.

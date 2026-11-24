@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The block-of-64 trick"
+title: "[Tech] The block-of-64 trick"
 ---
 
 Consider this problem: Given a DAG of `N` nodes and `M` edges where `N` could be up to `10^5`, there are `Q` queries, each query are two nodes `u` and `v`, you need to check if `v` is reachable from `u`.

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Catalan Number"
+title: "[Tech] Catalan Number"
 ---
 
 Catalan numbers are a sequence of natural numbers that occur in various counting problems in combinatorial mathematics. The n-th Catalan number can be expressed directly in terms of binomial coefficients by the formula:

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Highly Composite Number And Number Theory"
+title: "[Tech] Highly Composite Number And Number Theory"
 ---
 
 A highly composite number (HCN) is a positive integer with more divisors than any smaller positive integer.

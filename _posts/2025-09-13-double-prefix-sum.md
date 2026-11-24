@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Double Prefix Sum Technique"
+title: "[Tech] Double Prefix Sum Technique"
 ---
 Prefix sum is a common technique to calculate the sum of elements in a range efficiently.
 Double prefix sum is an extension of this technique that can be used to solve more complex problems. Just like you can expected, we will calculate prefix sum of prefix sum of a given array. But why would we need to do that?

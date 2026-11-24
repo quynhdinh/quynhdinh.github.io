@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Contribution to sum technique"
+title: "[Tech] Contribution to sum technique"
 ---
 This is a common technique that can be used to solve many problems. The idea is to consider the contribution of each element to the final answer instead of considering the elements themselves. Here are some problems that can be solved using this technique.
 
