@@ -16,11 +16,11 @@ Then, in early 2026, after moving to New York, I thought it might be nice to hav
 
 But over the past few months, I've noticed something quite interesting: I don't really bother watching other people's stories or keeping up with their lives anymore.
 
-And I want to be clear: it doesn't mean I don't care about you or what's happening in your life. I simply don't feel the need to keep up with everyone's updates through Instagram.
+And I want to be clear: it doesn't mean I don't care about you or what's happening in your life. I simply don't feel the need to look into people's lives through Instagram.
 
-At this point, I don't feel the need to prove to people that I don't use Instagram, or explain why I choose not to, like I did seven years ago. It's simply how I feel now, and I'm happy to stay true to that.
+At this point, I don't feel the need to prove to people that I don't use Instagram, or explain why I choose not to, like I did seven years ago. It's simply that the time has come. That is simply exactly how I feel now, and I'm happy to stay true to that.
 
-To put it simply, I think **I've finally outgrown Instagram**.
+To put it another way, I think **I've finally outgrown Instagram**.
 
 One more thing, though. Not using Instagram at all means I'll have a hard time explaining myself at networking events when people want to exchange socials. I've read somewhere that smoking once a week isn't that bad, so maybe I'll just log back in once every two weeks if I try hard enough. Lol.
 
